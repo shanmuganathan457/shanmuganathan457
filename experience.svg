@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Experience"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
+<rect width="1000" height="440" rx="14" fill="#0d1117"/><rect x=".5" y=".5" width="999" height="439" rx="14" fill="none" stroke="#ffffff" stroke-opacity=".10"/>
+<rect x="299" y="34" width="2" height="0" fill="url(#lg)"><animate attributeName="height" from="0" to="316" dur="2.5s" fill="freeze"/></rect><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.5s" fill="freeze"/>
+<text x="270" y="39" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#8b949e">Jun – Sep 2026</text>
+<circle cx="300" cy="34" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2.5"/><circle cx="300" cy="34" r="2.5" fill="#2dd4bf"/>
+<text x="330" y="32" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Junior AI Engineer</text>
+<text x="330" y="54" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Swivel Technology · Remote</text><text x="330" y="74" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#2dd4bf">Message-routing pipeline · OpenAI, Gemini, Hugging Face integration</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.5s" fill="freeze"/>
+<text x="270" y="117" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#8b949e">Mar – Jun 2026</text>
+<circle cx="300" cy="112" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2.5"/><circle cx="300" cy="112" r="2.5" fill="#2dd4bf"/>
+<text x="330" y="110" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">AI Engineer Intern</text>
+<text x="330" y="132" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Swivel Technology · Remote</text><text x="330" y="152" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#2dd4bf">Data preprocessing · ML pipeline · AI feature testing</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0s" dur="0.5s" fill="freeze"/>
+<text x="270" y="195" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#8b949e">Jul 2025 – Feb 2026</text>
+<circle cx="300" cy="190" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2.5"/><circle cx="300" cy="190" r="2.5" fill="#2dd4bf"/>
+<text x="330" y="188" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">UI/UX and React Developer</text>
+<text x="330" y="210" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Appikorn Software Consultancy · Puducherry</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.5s" dur="0.5s" fill="freeze"/>
+<text x="270" y="273" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#8b949e">Apr – Jun 2025</text>
+<circle cx="300" cy="268" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2.5"/><circle cx="300" cy="268" r="2.5" fill="#2dd4bf"/>
+<text x="330" y="266" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">UI/UX Intern</text>
+<text x="330" y="288" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">Appikorn Software Consultancy · Puducherry</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.5s" fill="freeze"/>
+<text x="270" y="351" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#8b949e">Mar 2025</text>
+<circle cx="300" cy="346" r="7" fill="#0d1117" stroke="#2dd4bf" stroke-width="2.5"/><circle cx="300" cy="346" r="2.5" fill="#2dd4bf"/>
+<text x="330" y="344" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">UI/UX Designer Intern</text>
+<text x="330" y="366" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">ParkQwik</text></g></svg>
